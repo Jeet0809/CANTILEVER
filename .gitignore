@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebooks and checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+sentiment_env/
+*.env/
+.env/
+
+# Model and data files
+*.joblib
+*.ll
+*.lr
+*.csv
+
+# VS Code settings (optional)
+.vscode/
